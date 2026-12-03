@@ -1,0 +1,1 @@
+2026-12-03T04:32:36.003Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}
